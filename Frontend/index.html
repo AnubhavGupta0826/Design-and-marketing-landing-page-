@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RealTrust – Realtor Landing Page</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <h2 class="logo">RealTrust</h2>
+
+        <!-- mobile menu button (visible via CSS when needed) -->
+        <!-- <button class="mobile-menu-btn" aria-label="Open menu">☰</button> -->
+
+        <ul class="nav-links">
+            <!-- use anchor hrefs that match section IDs for reliable smooth scroll -->
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+        </ul>
+        <button class="contact-btn">Contact</button>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-left">
+            <h1>Consultation, Design & Marketing</h1>
+        </div>
+
+        <!-- wrap inputs in a form for proper submission -->
+        <form class="hero-form" id="heroForm" novalidate>
+            <h3>Get a Free Consultation</h3>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="text" placeholder="Phone Number" required>
+            <button type="submit">Get Quick Quote</button>
+        </form>
+    </section>
+
+    <!-- realtor-section -->
+    <section id="services" class="realtor-section">
+        <div class="left-content">
+            <h2>Not Your Average Realtor</h2>
+            <p>
+                Real estate strategies for selling a property with modern
+                staging and effective marketing to get homeowners top dollar
+                on the market.
+            </p>
+        </div>
+
+        <div class="right-images">
+            <div class="circle large">
+                <img src="https://picsum.photos/300?random=1" alt="Real Estate Image 1">
+            </div>
+
+            <div class="small-images">
+                <div class="circle small">
+                    <img src="https://picsum.photos/200?random=2" alt="Real Estate Image 2">
+                </div>
+                <div class="circle small">
+                    <img src="https://picsum.photos/200?random=3" alt="Real Estate Image 3">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why chose us -->
+    <section class="choose-us">
+
+        <h2 class="section-title">Why Choose Us?</h2>
+
+        <!-- FEATURES -->
+        <div class="features">
+            <div class="feature-box">
+                <div class="icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1946/1946488.png" alt="ROI Icon">
+                </div>
+                <h3>Potential ROI</h3>
+                <p>
+                    Whether you are looking to buy a new property or renovate
+                    your current home for sale, we will help you achieve great
+                    return on investment.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/1829/1829589.png" alt="Design Icon">
+                </div>
+                <h3>Design</h3>
+                <p>
+                    Our strategic and interior design ensures the perfect
+                    guidance through your design experience and excellent
+                    staging execution for better home appeal.
+                </p>
+            </div>
+
+            <div class="feature-box">
+                <div class="icon">
+                    <img src="https://cdn-icons-png.flaticon.com/512/833/833314.png" alt="Marketing Icon">
+                </div>
+                <h3>Marketing</h3>
+                <p>
+                    Staying active and informed, we create a great marketing
+                    plan to accompany your home to meet today’s buyers.
+                </p>
+            </div>
+        </div>
+
+        <!-- IMAGES GALLERY -->
+        <div class="gallery-row">
+
+            <!-- LEFT IMAGE -->
+            <div class="gallery-box left-box">
+                <img src="https://picsum.photos/360/260?random=21" alt="Image Left">
+                <span class="shape-orange"></span>
+            </div>
+
+            <!-- CENTER IMAGE -->
+            <div class="gallery-box center-box">
+                <img src="https://picsum.photos/420/300?random=22" alt="Image Center">
+                <span class="shape-blue"></span>
+                <span class="shape-light"></span>
+            </div>
+
+            <!-- RIGHT IMAGE -->
+            <div class="gallery-box right-box">
+                <img src="https://picsum.photos/340/240?random=23" alt="Image Right">
+                <span class="shape-orange-small"></span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- about section -->
+    <section id="projects" class="projects-section">
+    <h2>Our Projects</h2>
+    <p class="subtext">
+        We know what buyers are looking for and suggest projects that will bring
+        clients top dollar for the sale of their homes.
+    </p>
+    <div class="projects-container" id="projectsContainer">
+        <div class="project-card">
+            <img src="https://picsum.photos/300?random=1" alt="Real Estate Image 5">
+            <h3>Consultation</h3>
+            <p class="small">Project Name / Location</p>
+            <button class="read-btn">READ MORE</button>
+        </div>
+        <div class="project-card">
+            <img src="https://picsum.photos/300?random=2" alt="Real Estate Image 1">
+            <h3>Design</h3>
+            <p class="small">Project Name / Location</p>
+            <button class="read-btn">READ MORE</button>
+        </div>
+        <div class="project-card">
+            <img src="https://picsum.photos/300?random=3" alt="Real Estate Image 2">
+            <h3>Marketing & Design</h3>
+            <p class="small">Project Name / Location</p>
+            <button class="read-btn">READ MORE</button>
+        </div>
+        <div class="project-card">
+            <img src="https://picsum.photos/300?random=4" alt="Real Estate Image 3">
+            <h3>Consultation & Marketing</h3>
+            <p class="small">Project Name / Location</p>
+            <button class="read-btn">READ MORE</button>
+        </div>
+        <div class="project-card extra-card">
+            <img src="https://picsum.photos/300?random=5" alt="Real Estate Image 4">
+            <h3>Consultation</h3>
+            <p class="small">Project Name / Location</p>
+            <button class="read-btn">READ MORE</button>
+        </div>
+    </div>
+
+    <div style="text-align:center; margin-top:18px;">
+        <button id="toggleProjectsBtn" class="read-btn">Show More Projects</button>
+    </div>
+</section>
+
+
+    <!-- HAPPY CLIENTS -->
+    <section id="testimonials" class="clients-section">
+        <h2 class="section-title">Happy Clients</h2>
+        <section class="clients">
+            <div class="client-card">
+                <img src="https://randomuser.me/api/portraits/men/11.jpg" alt="">
+                <P>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua…</P>
+                <p>Great Service!</p>
+                <h4>Ravi Kumar</h4>
+            </div>
+
+            <div class="client-card">
+                <img src="https://randomuser.me/api/portraits/women/12.jpg" alt="">
+                <P>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua…</P>
+                <p>Highly Recommended!</p>
+                <h4>Shivani</h4>
+            </div>
+
+            <div class="client-card">
+                <img src="https://randomuser.me/api/portraits/men/13.jpg" alt="">
+                <P>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua…</P>
+                <p>Amazing Experience</p>
+                <h4>John</h4>
+            </div>
+
+            <div class="client-card">
+                <img src="https://randomuser.me/api/portraits/women/14.jpg" alt="">
+                <P>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
+                    et dolore magna aliqua…</P>
+                <p>Very Professional</p>
+                <h4>Mary</h4>
+            </div>
+        </section>
+    </section>
+
+    <!-- banner section -->
+    <section class="banner-section">
+        <div class="banner-content">
+            <h2>
+                Learn more about our listing process, as well as our<br>
+                additional staging and design work.
+            </h2>
+
+            <button class="banner-btn">LEARN MORE</button>
+        </div>
+    </section>
+
+    <!-- News letter  -->
+    <section class="newsletter">
+        <div class="menu-links">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#projects">Projects</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="subscribe-box">
+            <span class="title">Subscribe Us</span>
+
+            <form class="subscribe-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+        <div class="footer-left">
+            <p>All Rights Reserved 2023</p>
+        </div>
+
+        <div class="footer-center">
+            <img src="https://cdn-icons-png.flaticon.com/512/25/25694.png" class="footer-logo" alt="logo">
+            <span class="footer-title">Real Trust</span>
+        </div>
+
+        <div class="footer-right">
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="twitter"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="instagram"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="facebook"></a>
+            <a href="#"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384014.png" alt="linkedin"></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
